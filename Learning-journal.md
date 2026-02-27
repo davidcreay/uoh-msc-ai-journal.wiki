@@ -1,5 +1,3 @@
-# Learning journal
-
 Reflections and progress notes by module. One file per unit (or per week); add dates in the content or filename as you like.
 
 - **ml/** — Machine Learning (units 1–11)
