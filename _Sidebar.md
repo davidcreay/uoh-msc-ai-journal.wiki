@@ -4,12 +4,12 @@
 
 ### Machine Learning
 - [Module index](ml)
-- [Unit 1](ml/unit01)
-- [Unit 2](ml/unit02)
-- [Unit 3](ml/unit03)
-- [Unit 4](ml/unit04)
-- [Unit 5](ml/unit05)
-- [Unit 6](ml/unit06)
+- [Fundamentals](ml/unit01)
+- [Unsupervised Learning 1](ml/unit02)
+- [Unsupervised Learning 2](ml/unit03)
+- [Supervised Learning 1](ml/unit04)
+- [Supervised Learning 2](ml/unit05)
+- [Supervised Learning 3](ml/unit06)
 - [Unit 7](ml/unit07)
 - [Unit 8](ml/unit08)
 - [Unit 9](ml/unit09)
