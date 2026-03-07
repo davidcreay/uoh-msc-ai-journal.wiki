@@ -2,7 +2,7 @@
 
 ### Machine Learning
 - [[ml/unit01]]
-- [[ml/unit02|Unit 02: Unsupervised Learning 1]]
+- [[ml/unit02]]
 - [[ml/unit03|Unit 03: Unsupervised Learning 2]]
 - [[ml/unit04|Unit 04: Supervised Learning 1]]
 - [[ml/unit05|Unit 05: Supervised Learning 2]]
