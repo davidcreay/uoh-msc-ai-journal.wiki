@@ -4,7 +4,7 @@ Reflections and notes for the Machine Learning module (units 1–11).
 
 ## Units
 
-- [[Unit 1 — Fundamentals|ml/unit01]]
+- [ml/unit01]
 - [[Unit 2 — Unsupervised Learning 1|ml/unit02]]
 - [[Unit 3 — Unsupervised Learning 2|ml/unit03]]
 - [[Unit 4 — Supervised Learning 1|ml/unit04]]
