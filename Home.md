@@ -4,14 +4,14 @@ Reflections and notes for the Machine Learning module (units 1–11).
 
 ## Units
 
-- [ml/unit01](Unit01)
-- [[Unit 2 — Unsupervised Learning 1|ml/unit02]]
-- [[Unit 3 — Unsupervised Learning 2|ml/unit03]]
-- [[Unit 4 — Supervised Learning 1|ml/unit04]]
-- [[Unit 5 — Supervised Learning 2|ml/unit05]]
-- [[Unit 6 — Supervised Learning 3|ml/unit06]]
-- [[Unit 7|ml/unit07]]
-- [[Unit 8|ml/unit08]]
-- [[Unit 9|ml/unit09]]
-- [[Unit 10|ml/unit10]]
-- [[Unit 11|ml/unit11]]
+- [Unit 01](ml/unit01)
+- [Unit 02 — Unsupervised Learning 1](ml/unit02)
+- [Unit 03 — Unsupervised Learning 2](ml/unit03)
+- [Unit 04 — Supervised Learning 1](ml/unit04)
+- [Unit 05 — Supervised Learning 2](ml/unit05)
+- [Unit 06 — Supervised Learning 3](ml/unit06)
+- [Unit 07](ml/unit07)
+- [Unit 08](ml/unit08)
+- [Unit 09](ml/unit09)
+- [Unit 10](ml/unit10)
+- [Unit 11](ml/unit11)
